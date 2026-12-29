@@ -1,4 +1,4 @@
-# Daily "What if" Shorts (runs 11:47, 17:47, 20:47 Europe/Athens)
+# Daily "What if" Shorts (runs 15:47, 18:47, 21:47 Europe/Athens)
 Owner asked (2026-12-29) for 3 videos a day on YouTube and TikTok without being prompted. Each run makes ONE video and posts it to both.
 
 ## Steps
@@ -11,4 +11,4 @@ Owner asked (2026-12-29) for 3 videos a day on YouTube and TikTok without being 
 7. YouTube: Zapier upload_video (YouTubeV4CLIAPI, youtube_upload_video): public, made_for_kids false, category_id "28", tags; description with the question and #shorts #whatif + topic tags.
 8. TikTok: Windsor tiktok_organic create_video_post, account _0001jCvF1zab9jtQmYwbUdxr0B-JNDQtG14, is_ai_generated true, caption with 4-5 hashtags.
 9. Append date, time, topic, links, to log.md, commit, push.
-10. If an upload hits a limit or needs approval, do not work around it; say so in one line. Mondays 11:47: check which videos got most views (YouTube/TikTok data) and favor those topics.
+10. If an upload hits a limit or needs approval, do not work around it; say so in one line. Mondays 15:47: check which videos got most views (YouTube/TikTok data) and favor those topics.

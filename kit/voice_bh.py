@@ -13,7 +13,7 @@ S=["What if you fell into a black hole?",
 "Follow for more videos like this."]
 out=[];words=[];starts=[];t=0
 for s in S:
-    a,sr=k.create(s,voice="am_michael",speed=1.0,lang="en-us")
+    a,sr=k.create(s,voice="am_michael",speed=0.9,lang="en-us")
     nz=np.where(np.abs(a)>.01)[0];a=a[max(0,nz[0]-int(.03*sr)):nz[-1]+int(.06*sr)]
     d=len(a)/sr;ws=s.split();wt=[len(w)+2+(4 if w[-1] in ",.?" else 0) for w in ws];c=0;starts.append(round(t,2))
     for w,x in zip(ws,wt):

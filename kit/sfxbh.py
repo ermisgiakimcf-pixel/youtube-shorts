@@ -13,6 +13,10 @@ def whoosh(t):
 def chime(t,freq): add(t,1.0,lambda x,p:(math.sin(math.tau*freq*x)+.4*math.sin(math.tau*freq*2*x))*math.exp(-x*5),0.045)
 for n_,s in enumerate(json.load(open("bh.json"))["starts"][1:]):
     whoosh(s); chime(s,[659,523,587,440][n_%4])
+# "follow" jingle: bright rising bells on the last line
+f0=json.load(open("bh.json"))["starts"][-1]
+for d_,fr in zip([0,.13,.26,.39],[784,988,1175,1568]):
+    add(f0+d_,1.1,lambda x,p,fr=fr:(math.sin(math.tau*fr*x)+.3*math.sin(math.tau*fr*3*x))*math.exp(-x*4),0.11)
 for n in range(N):  # quiet space pad
     x=n/R; fade=min(1,x/1.5,(N/R-x)/1.5)
     b[n]+=0.012*fade*(math.sin(math.tau*110*x)+math.sin(math.tau*164.8*x)+.6*math.sin(math.tau*220.5*x))*(.8+.2*math.sin(x*.9))

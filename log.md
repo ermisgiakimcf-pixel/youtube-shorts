@@ -13,3 +13,4 @@
 - 2027-01-01 15:47 Standing on a neutron star (YouTube Phinix Gamerz https://www.youtube.com/watch?v=g-rf4cbumfw, TikTok posted, no id returned)
 - 2027-01-01 18:47 Flying on Titan (YouTube Phinix Gamerz https://www.youtube.com/watch?v=Q0Ztfb5aQDY, TikTok posted, no id returned)
 - 2027-01-01 21:47 All the ice on Earth melted (YouTube Phinix Gamerz https://www.youtube.com/watch?v=A6TToxKWjsw, TikTok posted, no id returned)
+- 2027-01-02 15:47 All humans vanished (YouTube Phinix Gamerz https://www.youtube.com/watch?v=UmF48LV-140, TikTok posted, no id returned)
